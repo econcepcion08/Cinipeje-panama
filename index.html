@@ -85,7 +85,7 @@
               <circle cx="120" cy="120" r="82" fill="url(#logoGreenGrad)" filter="url(#logoSprayEdge)" />
               <circle cx="120" cy="120" r="66" fill="#096830" opacity="0.55" />
 
-              <!-- Cruz marrón con remate diagonal superior fiel al emblema -->
+              <!-- Cruz marrón con remate diagonal superior -->
               <polygon points="111,42 129,34 129,204 111,204" fill="#6D4325" />
               <rect x="65" y="79" width="110" height="17" fill="#6D4325" />
 
@@ -95,13 +95,9 @@
 
               <!-- Paloma blanca fiel al emblema original (cabeza a la izquierda, alas abiertas y plumaje detallado) -->
               <g fill="#FFFFFF" stroke="#064424" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
-                <!-- Ala derecha (más alta y extendida) -->
                 <path d="M 124,113 C 136,96 154,81 178,68 C 174,73 169,77 164,80 C 171,78 176,77 180,76 C 174,82 167,86 160,89 C 168,88 173,88 177,88 C 170,93 162,96 155,98 C 162,98 168,99 172,100 C 164,104 156,106 149,107 C 155,108 160,110 163,112 C 154,114 146,114 139,114 C 144,116 149,118 152,121 C 143,121 135,120 128,119 Z" />
-                <!-- Ala izquierda (extendida hacia arriba izquierda) -->
                 <path d="M 111,111 C 98,95 81,82 61,72 C 64,77 69,81 74,84 C 67,82 62,81 58,80 C 64,86 70,90 77,93 C 69,92 64,92 60,92 C 67,97 74,100 81,102 C 74,102 68,103 64,104 C 72,108 80,110 87,111 C 81,112 76,114 73,116 C 82,118 90,118 97,118 C 92,120 88,122 85,125 C 94,125 101,124 107,122 Z" />
-                <!-- Cuerpo, cabeza mirando a la izquierda y cola desplegada abajo -->
                 <path d="M 111,111 C 107,106 102,105 97,108 C 94,110 92,112 88,113 C 92,115 95,116 98,116 C 100,121 105,125 111,127 C 108,133 102,140 96,145 C 100,145 104,144 107,142 C 105,147 103,151 101,154 C 106,152 110,148 113,144 C 113,149 112,153 111,157 C 116,153 119,148 121,143 C 122,148 123,152 124,155 C 127,150 128,144 127,138 C 131,142 135,144 139,145 C 136,139 132,133 127,128 C 130,124 129,118 124,113 Z" />
-                <!-- Patita sutil debajo del pecho -->
                 <path d="M 103,125 L 98,133 L 94,132 M 98,133 L 101,136" fill="none" stroke="#064424" stroke-width="1.4" />
               </g>
 
@@ -122,7 +118,7 @@
         </a>
 
         <!-- Menú Desktop -->
-        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700">
+        <nav class="hidden lg:flex items-center gap-4 xl:gap-5 text-[13px] xl:text-sm font-semibold text-slate-700">
           <a href="#nosotros" class="hover:text-cinipeje-green transition-colors">Quiénes Somos</a>
           <a href="#directiva" class="hover:text-cinipeje-green transition-colors">Directiva</a>
           <a href="#iglesias" class="hover:text-cinipeje-green transition-colors">Iglesias</a>
@@ -132,6 +128,7 @@
             <span class="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span> En Vivo
           </a>
           <a href="#doctrina" class="hover:text-cinipeje-green transition-colors">Doctrina</a>
+          <a href="#instituto" class="hover:text-cinipeje-green transition-colors">Instituto Bíblico</a>
           <a href="#contacto" class="hover:text-cinipeje-green transition-colors">Contacto</a>
           <a href="#ofrendas" class="ml-1 px-4 py-2.5 rounded-xl bg-cinipeje-brown hover:bg-cinipeje-brownDark text-white font-semibold shadow-sm transition-all flex items-center gap-2">
             <i class="fa-solid fa-hand-holding-heart text-cinipeje-goldLight"></i>
@@ -147,7 +144,7 @@
     </div>
 
     <!-- Menú Móvil Desplegable -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1.5 shadow-xl">
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1.5 shadow-xl max-h-[82vh] overflow-y-auto">
       <a href="#nosotros" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Quiénes Somos</a>
       <a href="#directiva" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Directiva Regional</a>
       <a href="#iglesias" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Directorio de Iglesias</a>
@@ -157,6 +154,7 @@
         <span class="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span> Transmisiones en Vivo
       </a>
       <a href="#doctrina" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Doctrina y Recursos</a>
+      <a href="#instituto" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Instituto Bíblico</a>
       <a href="#contacto" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-cinipeje-mint hover:text-cinipeje-green font-semibold">Contacto y Ofrendas</a>
       <div class="pt-2">
         <a href="#ofrendas" class="mobile-link block text-center px-4 py-3 rounded-xl bg-cinipeje-brown text-white font-bold shadow">
@@ -181,7 +179,7 @@
           </h1>
 
           <p class="text-emerald-50/90 text-base sm:text-xl leading-relaxed mb-8 max-w-3xl">
-            Edificando congregaciones llenas del Espíritu Santo desde Chiriquí hasta Darién. Promovemos la unidad pentecostal, la sana doctrina bíblica y la expansión misionera del Reino de Dios en toda la nación panameña.
+            Edificando congregaciones llenas del Espíritu Santo desde Chiriquí hasta Darién. Promovemos la unidad, la sana doctrina bíblica y la expansión misionera del Reino de Dios en toda la nación panameña.
           </p>
 
           <div class="flex flex-wrap gap-4 mb-12">
@@ -349,7 +347,7 @@
             </p>
           </div>
 
-          <!-- Valores Institucionales (Ocupa ambas columnas) -->
+          <!-- Valores Institucionales -->
           <div class="sm:col-span-2 bg-cinipeje-greenDark text-white rounded-3xl p-7 shadow-md">
             <h4 class="font-serif text-xl font-bold text-cinipeje-goldLight mb-4">Valores Institucionales</h4>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -393,12 +391,10 @@
         </p>
       </div>
 
-      <!-- Subsección 1: Junta Directiva Principal (6 Miembros) -->
-      <div id="directiva-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Renderizado dinámicamente desde JS (ver arreglo directivaData en el script inferior) -->
-      </div>
+      <!-- Subsección 1: Junta Directiva Principal -->
+      <div id="directiva-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
-      <!-- Subsección 2: Direcciones de Ministerios y Departamentos Nacionales (5 Cargos) -->
+      <!-- Subsección 2: Direcciones de Ministerios y Departamentos Nacionales -->
       <div class="mt-16 pt-12 border-t border-emerald-900/10">
         <div class="max-w-2xl mx-auto text-center mb-10">
           <span class="text-cinipeje-brown font-bold text-xs uppercase tracking-widest">Áreas de Servicio Ministerial</span>
@@ -410,12 +406,10 @@
           </p>
         </div>
 
-        <div id="ministerios-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Renderizado dinámicamente desde JS (ver arreglo ministeriosData en el script inferior) -->
-        </div>
+        <div id="ministerios-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
       </div>
 
-      <!-- Subsección 3: Supervisores Provinciales (4 Provincias) -->
+      <!-- Subsección 3: Supervisores Provinciales -->
       <div class="mt-16 pt-12 border-t border-emerald-900/10">
         <div class="max-w-2xl mx-auto text-center mb-10">
           <span class="text-cinipeje-brown font-bold text-xs uppercase tracking-widest">Cobertura Territorial</span>
@@ -427,9 +421,7 @@
           </p>
         </div>
 
-        <div id="supervisores-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Renderizado dinámicamente desde JS (ver arreglo supervisoresData en el script inferior) -->
-        </div>
+        <div id="supervisores-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
       </div>
     </div>
   </section>
@@ -470,15 +462,11 @@
           </div>
         </div>
 
-        <div id="region-filters" class="flex flex-wrap gap-2">
-          <!-- Renderizado dinámicamente desde JS -->
-        </div>
+        <div id="region-filters" class="flex flex-wrap gap-2"></div>
       </div>
 
       <!-- Cuadrícula de Iglesias -->
-      <div id="churches-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
+      <div id="churches-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
 
@@ -495,20 +483,9 @@
         </p>
       </div>
 
-      <!-- Filtros del Blog -->
-      <div id="news-filters" class="flex flex-wrap justify-center gap-2.5 mb-10">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
-
-      <!-- Artículo Destacado Principal -->
-      <div id="featured-news-container" class="mb-10">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
-
-      <!-- Cuadrícula de Artículos del Blog -->
-      <div id="news-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
+      <div id="news-filters" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+      <div id="featured-news-container" class="mb-10"></div>
+      <div id="news-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     </div>
   </section>
 
@@ -525,15 +502,8 @@
         </p>
       </div>
 
-      <!-- Filtros de categoría de eventos -->
-      <div id="event-filters" class="flex flex-wrap justify-center gap-2.5 mb-10">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
-
-      <!-- Tarjetas de Eventos -->
-      <div id="events-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Renderizado dinámicamente desde JS -->
-      </div>
+      <div id="event-filters" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
+      <div id="events-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
 
@@ -553,7 +523,6 @@
       </div>
 
       <div class="grid lg:grid-cols-12 gap-8 items-start">
-        <!-- Reproductor Principal + Predicaciones Recientes -->
         <div class="lg:col-span-8 space-y-6">
           <div class="rounded-3xl overflow-hidden bg-cinipeje-charcoal border border-white/15 shadow-2xl">
             <div id="stream-player-container" class="aspect-video bg-gradient-to-br from-[#042413] via-[#083D22] to-[#2B180C] relative flex flex-col items-center justify-center p-6 text-center">
@@ -581,34 +550,10 @@
                 Transmisión Oficial · CINIPEJE Panamá
               </p>
               <p id="stream-status-text" class="text-emerald-200/80 text-xs mt-3">
-                Presiona reproducir o accede directamente a nuestra señal en Facebook Live
+                Presiona reproducir para iniciar la transmisión en vivo
               </p>
-
-              <!-- Botones de Acceso Directo a Facebook Live para Visitantes -->
-              <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
-                <button
-                  type="button"
-                  id="watch-fb-live-btn"
-                  onclick="openConfiguredFacebookLive()"
-                  class="px-5 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-xs sm:text-sm font-bold shadow-lg flex items-center gap-2 transition-transform hover:scale-105"
-                >
-                  <i class="fa-brands fa-facebook-f"></i>
-                  <span>Ver Transmisión en Facebook Live</span>
-                </button>
-                <a
-                  id="fb-page-external-link"
-                  href="https://www.facebook.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs sm:text-sm font-semibold flex items-center gap-2 transition-colors"
-                >
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                  <span>Ir a Página de Facebook</span>
-                </a>
-              </div>
             </div>
 
-            <!-- Reproductor Incrustado de Facebook Live (se activa automáticamente si configuras FACEBOOK_LIVE_VIDEO_URL) -->
             <div id="fb-live-embed-wrapper" class="hidden relative aspect-video bg-black">
               <iframe
                 id="fb-live-iframe"
@@ -621,15 +566,12 @@
             </div>
           </div>
 
-          <!-- Predicaciones anteriores -->
           <div>
             <h4 class="font-serif text-lg font-bold text-cinipeje-goldLight mb-3 flex items-center gap-2">
               <i class="fa-solid fa-photo-film"></i>
               <span>Mensajes y Cultos Recientes</span>
             </h4>
-            <div id="sermons-list" class="grid sm:grid-cols-3 gap-4">
-              <!-- Renderizado dinámicamente desde JS -->
-            </div>
+            <div id="sermons-list" class="grid sm:grid-cols-3 gap-4"></div>
           </div>
         </div>
 
@@ -704,9 +646,7 @@
             <i class="fa-solid fa-book-open text-cinipeje-brown"></i>
             <span>Pilares de Nuestra Declaración de Fe Pentecostal</span>
           </h3>
-          <div id="doctrine-accordion" class="space-y-3">
-            <!-- Generado por JS -->
-          </div>
+          <div id="doctrine-accordion" class="space-y-3"></div>
         </div>
 
         <!-- Descargas Institucionales -->
@@ -720,10 +660,100 @@
               Material oficial disponible para consulta y descarga gratuita de nuestras iglesias afiliadas.
             </p>
 
-            <div id="resources-list" class="space-y-3.5">
-              <!-- Generado por JS -->
-            </div>
+            <div id="resources-list" class="space-y-3.5"></div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8B. INSTITUTO BÍBLICO REGIONAL CINIPEJE PANAMÁ -->
+  <section id="instituto" class="py-20 bg-cinipeje-mint/70 border-t border-emerald-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Encabezado -->
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-cinipeje-brown font-bold text-xs uppercase tracking-widest">Formación Teológica y Ministerial</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cinipeje-greenDark mt-2 mb-4">
+          Instituto Bíblico Pentecostal CINIPEJE Panamá
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Capacitando obreros aprobados que trazan bien la palabra de verdad (2 Timoteo 2:15). Formación sistemática en Sagradas Escrituras, teología pentecostal, homilética y liderazgo eclesiástico para toda la República de Panamá.
+        </p>
+      </div>
+
+      <!-- Tarjetas de Modalidades de Estudio -->
+      <div class="grid md:grid-cols-3 gap-6 mb-14">
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-cinipeje-green flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-school"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-cinipeje-greenDark mb-2">Sede Central Presencial</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3">
+            Clases nocturnas los dias martes en el Templo Central de Ciudad Bolívar, Ciudad de Panamá, con biblioteca física y mentoría pastoral directa.
+          </p>
+          <span class="inline-block text-xs font-bold text-cinipeje-brown bg-amber-50 px-3 py-1 rounded-lg">
+            Martes 6:30 PM – 10:00 PM
+          </span>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-cinipeje-brown flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-map-signs"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-cinipeje-greenDark mb-2">Extensiones Provinciales</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3">
+            Aulas descentralizadas en Panamá Oeste (La Chorrera), Veraguas (Santiago) y Chiriquí (David) para facilitar el acceso en el interior.
+          </p>
+          <span class="inline-block text-xs font-bold text-cinipeje-green bg-emerald-50 px-3 py-1 rounded-lg">
+            Sedes Zonales Activas
+          </span>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-cinipeje-greenDark text-cinipeje-goldLight flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-laptop-file"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-cinipeje-greenDark mb-2">Aula Virtual en Vivo</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-3">
+            Sesiones interactivas por videoconferencia, guías digitales y evaluaciones en línea para estudiantes en zonas apartadas y comarcas.
+          </p>
+          <span class="inline-block text-xs font-bold text-cinipeje-brown bg-amber-50 px-3 py-1 rounded-lg">
+            Martes y Jueves 7:30 PM
+          </span>
+        </div>
+      </div>
+
+      <!-- Filtros de Programas Académicos -->
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <h3 class="font-serif text-2xl font-bold text-cinipeje-greenDark">Programas y Niveles de Estudio</h3>
+        <div id="bible-institute-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Cuadrícula de Programas -->
+      <div id="bible-courses-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12"></div>
+
+      <!-- Banner de Convocatoria e Inscripción -->
+      <div class="bg-cinipeje-greenDark text-white rounded-3xl p-7 sm:p-10 shadow-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-cinipeje-goldLight/25">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-cinipeje-goldLight text-xs font-bold uppercase tracking-wider mb-3">
+            <i class="fa-solid fa-graduation-cap"></i> Matrículas Abiertas 2027
+          </span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">
+            ¿Sientes el llamado a servir y profundizar en las Escrituras?
+          </h3>
+          <p class="text-emerald-100/85 text-sm sm:text-base">
+            Solicita tu admisión en línea. Se requiere carta de recomendación de tu pastor local y compromiso de asistencia regular.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <button
+            type="button"
+            onclick="openInstituteModal('Certificado en Estudios Bíblicos Básicos')"
+            class="px-6 py-3.5 rounded-xl bg-cinipeje-brown hover:bg-cinipeje-brownDark text-white font-bold text-sm shadow-lg transition-all flex items-center gap-2 border border-cinipeje-goldLight/30"
+          >
+            <i class="fa-solid fa-user-plus text-cinipeje-goldLight"></i>
+            <span>Solicitar Admisión</span>
+          </button>
         </div>
       </div>
     </div>
@@ -839,7 +869,6 @@
 
           <!-- Contenido Pestaña 1: Cuentas Bancarias en Panamá y Yappy -->
           <div id="panel-bank" class="space-y-4">
-            <!-- Banco General -->
             <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70">
               <div class="flex items-center justify-between mb-1">
                 <span class="text-xs font-extrabold uppercase tracking-wider text-cinipeje-green">Banco General – Cuenta Corriente</span>
@@ -854,7 +883,6 @@
               </div>
             </div>
 
-            <!-- Caja de Ahorros -->
             <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70">
               <div class="flex items-center justify-between mb-1">
                 <span class="text-xs font-extrabold uppercase tracking-wider text-cinipeje-brown">Caja de Ahorros – Fondo Misionero</span>
@@ -869,7 +897,6 @@
               </div>
             </div>
 
-            <!-- Yappy Institucional -->
             <div class="p-4 rounded-2xl border border-emerald-200 bg-emerald-50/60 flex items-center justify-between gap-4">
               <div>
                 <span class="text-xs font-extrabold uppercase text-cinipeje-greenDark block">Directorio Yappy Institucional</span>
@@ -948,15 +975,12 @@
                 <circle cx="120" cy="120" r="82" fill="url(#footerLogoGrad)" filter="url(#footerSprayEdge)" />
                 <circle cx="120" cy="120" r="66" fill="#096830" opacity="0.55" />
 
-                <!-- Cruz marrón con remate diagonal superior -->
                 <polygon points="111,42 129,34 129,204 111,204" fill="#6D4325" />
                 <rect x="65" y="79" width="110" height="17" fill="#6D4325" />
 
-                <!-- Pez / Ichthys en contorno marrón grueso cruzándose abajo -->
                 <path d="M 120,44 C 154,84 154,142 103,189" fill="none" stroke="#6D4325" stroke-width="5.2" stroke-linecap="round" />
                 <path d="M 120,44 C 86,84 86,142 137,189" fill="none" stroke="#6D4325" stroke-width="5.2" stroke-linecap="round" />
 
-                <!-- Paloma blanca fiel al emblema original -->
                 <g fill="#FFFFFF" stroke="#064424" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
                   <path d="M 124,113 C 136,96 154,81 178,68 C 174,73 169,77 164,80 C 171,78 176,77 180,76 C 174,82 167,86 160,89 C 168,88 173,88 177,88 C 170,93 162,96 155,98 C 162,98 168,99 172,100 C 164,104 156,106 149,107 C 155,108 160,110 163,112 C 154,114 146,114 139,114 C 144,116 149,118 152,121 C 143,121 135,120 128,119 Z" />
                   <path d="M 111,111 C 98,95 81,82 61,72 C 64,77 69,81 74,84 C 67,82 62,81 58,80 C 64,86 70,90 77,93 C 69,92 64,92 60,92 C 67,97 74,100 81,102 C 74,102 68,103 64,104 C 72,108 80,110 87,111 C 81,112 76,114 73,116 C 82,118 90,118 97,118 C 92,120 88,122 85,125 C 94,125 101,124 107,122 Z" />
@@ -996,6 +1020,7 @@
             <li><a href="#eventos" class="hover:text-cinipeje-goldLight transition-colors">Calendario de Convenciones</a></li>
             <li><a href="#envivo" class="hover:text-cinipeje-goldLight transition-colors">Transmisiones en Vivo</a></li>
             <li><a href="#doctrina" class="hover:text-cinipeje-goldLight transition-colors">Declaración de Fe y Recursos</a></li>
+            <li><a href="#instituto" class="hover:text-cinipeje-goldLight transition-colors">Instituto Bíblico Regional</a></li>
           </ul>
         </div>
 
@@ -1089,31 +1114,80 @@
     </div>
   </div>
 
+  <!-- MODAL SOLICITUD DE ADMISIÓN INSTITUTO BÍBLICO -->
+  <div id="institute-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-emerald-900/15 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeInstituteModal()" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold uppercase text-cinipeje-brown tracking-wider">Instituto Bíblico CINIPEJE</span>
+      <h3 class="font-serif text-2xl font-bold text-cinipeje-greenDark mt-1 mb-1">Solicitud de Admisión</h3>
+      <p class="text-xs text-slate-500 mb-5">Complete sus datos para iniciar su proceso de matrícula académica.</p>
+
+      <form id="institute-register-form" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Programa de Interés *</label>
+          <select id="institute-program-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:border-cinipeje-green outline-none">
+            <option value="Certificado en Estudios Bíblicos Básicos">Nivel I · Certificado en Estudios Bíblicos Básicos (1 año)</option>
+            <option value="Diplomado en Teología Pentecostal y Ministerio">Nivel II · Diplomado en Teología Pentecostal y Ministerio (2 años)</option>
+            <option value="Bachillerato Ministerial Avanzado">Nivel III · Bachillerato Ministerial Avanzado (3 años)</option>
+            <option value="Pedagogía y Escuela Dominical">Curso Corto · Pedagogía y Escuela Dominical</option>
+            <option value="Homilética y Predicación Bíblica">Curso Corto · Homilética y Predicación Bíblica</option>
+            <option value="Misiones y Plantación de Iglesias">Curso Corto · Misiones y Plantación de Iglesias</option>
+          </select>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nombre Completo *</label>
+            <input type="text" required placeholder="Nombre y Apellido" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-cinipeje-green outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Teléfono / WhatsApp *</label>
+            <input type="tel" required placeholder="+507 6000-0000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-cinipeje-green outline-none" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Modalidad Preferida *</label>
+            <select class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:border-cinipeje-green outline-none">
+              <option>Sede Central (Río Abajo, Panamá)</option>
+              <option>Extensión Panamá Oeste (La Chorrera)</option>
+              <option>Extensión Veraguas (Santiago)</option>
+              <option>Extensión Chiriquí (David)</option>
+              <option>Aula Virtual en Vivo (Zoom/Meet)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Iglesia Local *</label>
+            <input type="text" required placeholder="Ej. Templo Central" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-cinipeje-green outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nombre de su Pastor Titular *</label>
+          <input type="text" required placeholder="Para validación de carta pastoral" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-cinipeje-green outline-none" />
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl bg-cinipeje-green hover:bg-cinipeje-greenDark text-white font-bold text-sm shadow mt-2">
+          Enviar Solicitud de Matrícula
+        </button>
+      </form>
+    </div>
+  </div>
+
   <!-- JAVASCRIPT INTEGRADO -->
   <script>
     // =========================================================================
     // CONFIGURACIÓN DE TRANSMISIÓN EN VIVO (EDITAR AQUÍ ANTES DE SUBIR A GITHUB)
     // =========================================================================
-    // 1. FACEBOOK_PAGE_URL: Coloca aquí el enlace oficial de la página de Facebook
-    //    de CINIPEJE Panamá (ejemplo: "https://www.facebook.com/cinipejepma").
-    // 2. FACEBOOK_LIVE_VIDEO_URL: Cuando tengas un culto o convención en vivo,
-    //    pega aquí el enlace del video/directo (ejemplo: "https://www.facebook.com/cinipejepma/videos/1234567890/").
-    //    - Si lo dejas vacío (""), el botón "Ver Transmisión en Facebook Live" abrirá
-    //      directamente la página de Facebook del Concilio.
-    //    - Si pegas el enlace de un video/directo, se incrustará automáticamente
-    //      en el reproductor de la página web para todos los visitantes.
     const FACEBOOK_PAGE_URL = "https://www.facebook.com";
     const FACEBOOK_LIVE_VIDEO_URL = "";
 
     // ==========================================
     // 1. DATOS INSTITUCIONALES DE PANAMÁ
     // ==========================================
-    // GUÍA PARA SUBIR FOTOS EN GITHUB PAGES:
-    // 1. Crea una carpeta llamada "img" junto a tu archivo "index.html".
-    // 2. Guarda tus fotografías en esa carpeta usando exactamente estos nombres de archivo
-    //    (o cambia el nombre aquí para que coincida con tu archivo).
-    // 3. Si una imagen aún no está en la carpeta "img/", la página mostrará automáticamente
-    //    un marco visual de respaldo sin romperse.
     const directivaData = [
       {
         id: "dir-1",
@@ -1165,8 +1239,6 @@
       }
     ];
 
-    // NOTA PARA EDITAR DEPARTAMENTOS NACIONALES:
-    // Cuando se designen los titulares, actualice `nombre`, cambie `pendiente: false` y agregue su foto en "img/".
     const ministeriosData = [
       {
         id: "min-1",
@@ -1215,8 +1287,6 @@
       }
     ];
 
-    // NOTA PARA EDITAR SUPERVISORES PROVINCIALES:
-    // Cuando se designen los supervisores de cada provincia, actualice `nombre`, cambie `pendiente: false` y agregue su foto en "img/".
     const supervisoresData = [
       {
         id: "sup-1",
@@ -1358,10 +1428,6 @@
       }
     ];
 
-    // Datos de Noticias tipo Blog (Ayudas del Concilio a las iglesias y eventos realizados)
-    // GUÍA DE FOTOS DE NOTICIAS EN CARPETA "img/":
-    // Guarda tus fotos con estos nombres dentro de "img/" (o edita las rutas abajo)
-    // para que se muestren automáticamente en GitHub Pages.
     const newsData = [
       {
         id: 201,
@@ -1616,17 +1682,74 @@
       }
     ];
 
+    const bibleCoursesData = [
+      {
+        id: "ib-1",
+        nivel: "Programas Regulares",
+        duracion: "1 Año (3 Cuatrimestres)",
+        titulo: "Certificado en Estudios Bíblicos Básicos",
+        materias: "Panorama del Antiguo y Nuevo Testamento, Doctrinas Fundamentales, Vida de Cristo y Evangelismo Personal.",
+        requisito: "Membresía activa y recomendación pastoral.",
+        icono: "fa-book-open"
+      },
+      {
+        id: "ib-2",
+        nivel: "Programas Regulares",
+        duracion: "2 Años (6 Cuatrimestres)",
+        titulo: "Diplomado en Teología Pentecostal y Ministerio",
+        materias: "Neumatología (El Espíritu Santo), Homilética I y II, Hermenéutica Bíblica, Historia de la Iglesia e Iglesia y Familia.",
+        requisito: "Haber completado el Nivel I o examen de ubicación.",
+        icono: "fa-scroll"
+      },
+      {
+        id: "ib-3",
+        nivel: "Programas Regulares",
+        duracion: "3 Años (9 Cuatrimestres)",
+        titulo: "Bachillerato Ministerial Avanzado",
+        materias: "Teología Sistemática, Administración Eclesiástica, Consejería Pastoral, Ética Ministerial y Plantación de Iglesias.",
+        requisito: "Dirigido a obreros licenciados, diáconos y candidatos al ministerio.",
+        icono: "fa-graduation-cap"
+      },
+      {
+        id: "ib-4",
+        nivel: "Cursos Cortos",
+        duracion: "8 Semanas",
+        titulo: "Pedagogía y Escuela Dominical",
+        materias: "Didáctica bíblica por edades, manejo de aula infantil, elaboración de clases creativas y discipulado de niños.",
+        requisito: "Abierto a maestros y auxiliares de Escuela Dominical.",
+        icono: "fa-children"
+      },
+      {
+        id: "ib-5",
+        nivel: "Cursos Cortos",
+        duracion: "10 Semanas",
+        titulo: "Homilética y Predicación Bíblica",
+        materias: "Estructura del sermón expositivo y temático, exégesis básica, comunicación efectiva desde el púlpito y práctica supervisada.",
+        requisito: "Recomendación del pastor de su congregación.",
+        icono: "fa-microphone-lines"
+      },
+      {
+        id: "ib-6",
+        nivel: "Cursos Cortos",
+        duracion: "8 Semanas",
+        titulo: "Misiones y Plantación de Iglesias",
+        materias: "Bases bíblicas de la misión, evangelismo en áreas comarcales e interculturales, apertura de campos blancos.",
+        requisito: "Abierto a líderes de evangelismo y misiones.",
+        icono: "fa-earth-americas"
+      }
+    ];
+
     // ==========================================
     // 2. RENDERIZADO INICIAL DE COMPONENTES
     // ==========================================
     let selectedRegion = "Todas";
     let selectedNewsCategory = "Todas";
     let selectedEventCategory = "Todos";
+    let selectedBibleLevel = "Todos";
     let isStreamPlaying = false;
     let activeCarouselPostId = null;
     let activeCarouselIndex = 0;
 
-    // Genera el HTML del marco circular de fotografía con fallback elegante (vista limpia al público)
     function buildLeaderPhotoFrame(item, sizeClasses = "w-28 h-28") {
       const hasPhoto = item.fotoUrl && item.fotoUrl.trim() !== "";
       const fallbackSvg = `https://placehold.co/300x300/0B6B3A/FFFFFF?text=${encodeURIComponent(
@@ -1635,7 +1758,6 @@
 
       return `
         <div class="relative mx-auto ${sizeClasses} mb-4">
-          <!-- Marco circular elegante con anillo doble verde/marrón -->
           <div class="w-full h-full rounded-full p-1 bg-gradient-to-tr from-cinipeje-greenDark via-cinipeje-green to-cinipeje-brown shadow-md">
             <div class="w-full h-full rounded-full bg-cinipeje-mint overflow-hidden flex items-center justify-center relative border-2 border-white">
               <img
@@ -1912,7 +2034,6 @@
         const featuredFallback = `https://placehold.co/900x560/064424/FFFFFF?text=${encodeURIComponent(featured.provincia)}`;
         featuredContainer.innerHTML = `
           <article class="bg-white rounded-3xl overflow-hidden border border-emerald-900/15 shadow-md grid lg:grid-cols-12">
-            <!-- Contenedor Fotográfico de la Nota Destacada -->
             <div class="lg:col-span-6 relative min-h-[260px] sm:min-h-[340px] bg-gradient-to-br ${featured.gradiente} overflow-hidden group">
               <img
                 src="${featured.imagenUrl}"
@@ -1922,14 +2043,12 @@
               />
               <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent"></div>
 
-              <!-- Etiqueta superior sobre la fotografía -->
               <div class="absolute top-4 left-4 z-10">
                 <span class="px-3.5 py-1.5 rounded-full bg-cinipeje-greenDark/90 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-wider border border-white/20 shadow">
                   <i class="fa-solid fa-star text-cinipeje-goldLight mr-1"></i> Nota Destacada
                 </span>
               </div>
 
-              <!-- Pie de foto inferior sobre la imagen -->
               <div class="absolute bottom-4 left-4 right-4 text-white z-10">
                 <span class="inline-block px-2.5 py-0.5 rounded-md bg-cinipeje-brown text-[11px] font-bold mb-1.5">
                   ${featured.provincia}
@@ -1980,7 +2099,6 @@
         return `
         <article class="bg-white rounded-3xl overflow-hidden border border-emerald-900/10 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
           <div>
-            <!-- Espacio Fotográfico de la Tarjeta de Noticia -->
             <div class="relative aspect-[16/10] bg-gradient-to-r ${post.gradiente} overflow-hidden">
               <img
                 src="${post.imagenUrl}"
@@ -2077,10 +2195,7 @@
           </p>
           ${post.contenidoCompleto.map(parrafo => `<p>${parrafo}</p>`).join("")}
 
-          <!-- Carrusel de Galería Fotográfica (Mínimo 3 fotos de avances/eventos) -->
-          <div id="news-carousel-section" class="pt-5 mt-6 border-t border-slate-200">
-            <!-- Renderizado por renderNewsCarousel() -->
-          </div>
+          <div id="news-carousel-section" class="pt-5 mt-6 border-t border-slate-200"></div>
 
           <div class="pt-5 mt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
             <span class="text-xs text-slate-500">Departamento de Comunicaciones · CINIPEJE Panamá</span>
@@ -2094,7 +2209,6 @@
       document.getElementById("news-modal").classList.remove("hidden");
     }
 
-    // Renderiza el carrusel de fotos debajo de la nota completa en el modal
     function renderNewsCarousel() {
       const container = document.getElementById("news-carousel-section");
       const post = newsData.find(n => n.id === activeCarouselPostId);
@@ -2115,7 +2229,6 @@
           </h4>
         </div>
 
-        <!-- Visor Principal del Carrusel -->
         <div class="relative rounded-2xl overflow-hidden bg-cinipeje-charcoal border border-emerald-900/15 shadow-md aspect-[16/9]">
           <img
             src="${currentSlide.url}"
@@ -2127,7 +2240,6 @@
             <p class="text-white text-xs sm:text-sm font-medium">${currentSlide.descripcion}</p>
           </div>
 
-          <!-- Botón Anterior -->
           <button
             type="button"
             onclick="stepNewsCarousel(-1)"
@@ -2137,7 +2249,6 @@
             <i class="fa-solid fa-chevron-left"></i>
           </button>
 
-          <!-- Botón Siguiente -->
           <button
             type="button"
             onclick="stepNewsCarousel(1)"
@@ -2148,7 +2259,6 @@
           </button>
         </div>
 
-        <!-- Tira de Miniaturas Seleccionables -->
         <div class="grid grid-cols-3 sm:grid-cols-4 gap-2.5 mt-3">
           ${post.galeria.map((foto, idx) => {
             const isSelected = idx === activeCarouselIndex;
@@ -2400,6 +2510,88 @@
     }
 
     // ==========================================
+    // 5B. INSTITUTO BÍBLICO REGIONAL
+    // ==========================================
+    function renderBibleInstituteFilters() {
+      const levels = ["Todos", "Programas Regulares", "Cursos Cortos"];
+      const container = document.getElementById("bible-institute-filters");
+      if (!container) return;
+      container.innerHTML = levels.map(lvl => {
+        const active = lvl === selectedBibleLevel;
+        return `
+          <button
+            type="button"
+            onclick="filterBibleCourses('${lvl}')"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
+              active
+                ? "bg-cinipeje-green text-white shadow-sm"
+                : "bg-white text-slate-700 hover:bg-emerald-50 border border-emerald-900/10"
+            }"
+          >
+            ${lvl}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderBibleCourses() {
+      const container = document.getElementById("bible-courses-grid");
+      if (!container) return;
+      const filtered = bibleCoursesData.filter(
+        c => selectedBibleLevel === "Todos" || c.nivel === selectedBibleLevel
+      );
+
+      container.innerHTML = filtered.map(course => `
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-900/10 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="w-10 h-10 rounded-xl bg-emerald-50 text-cinipeje-green flex items-center justify-center border border-emerald-900/10">
+                <i class="fa-solid ${course.icono}"></i>
+              </span>
+              <span class="px-3 py-1 rounded-full ${course.nivel === "Programas Regulares" ? "bg-emerald-100 text-cinipeje-greenDark" : "bg-amber-100 text-cinipeje-brownDark"} text-xs font-bold">
+                ${course.duracion}
+              </span>
+            </div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-cinipeje-brown block mb-1">${course.nivel}</span>
+            <h4 class="font-serif text-xl font-bold text-cinipeje-greenDark mb-3 leading-snug">${course.titulo}</h4>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+              <strong class="text-slate-800">Materias clave:</strong> ${course.materias}
+            </p>
+            <div class="text-xs text-slate-500 bg-cinipeje-mint p-3 rounded-xl mb-5">
+              <strong class="text-cinipeje-greenDark">Requisito:</strong> ${course.requisito}
+            </div>
+          </div>
+          <button
+            type="button"
+            onclick="openInstituteModal('${course.titulo}')"
+            class="w-full py-2.5 px-4 rounded-xl bg-cinipeje-mint hover:bg-cinipeje-green text-cinipeje-greenDark hover:text-white border border-cinipeje-green/25 font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
+          >
+            <i class="fa-solid fa-pen-to-square"></i>
+            <span>Inscribirme en este Programa</span>
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function filterBibleCourses(level) {
+      selectedBibleLevel = level;
+      renderBibleInstituteFilters();
+      renderBibleCourses();
+    }
+
+    function openInstituteModal(programTitle) {
+      const select = document.getElementById("institute-program-select");
+      if (select && programTitle) {
+        select.value = programTitle;
+      }
+      document.getElementById("institute-modal").classList.remove("hidden");
+    }
+
+    function closeInstituteModal() {
+      document.getElementById("institute-modal").classList.add("hidden");
+    }
+
+    // ==========================================
     // 6. UTILIDADES (TOAST, PORTAPAPELES Y OFRENDAS)
     // ==========================================
     function showToast(message, type = "success") {
@@ -2455,6 +2647,8 @@
       renderSermons();
       renderDoctrine();
       renderResources();
+      renderBibleInstituteFilters();
+      renderBibleCourses();
       initFacebookLivePlayer();
 
       // Menú móvil
@@ -2566,6 +2760,17 @@
           closeEventModal();
           showToast("¡Pre-inscripción confirmada! Te esperamos en el evento.", "success");
           eventRegisterForm.reset();
+        });
+      }
+
+      // Formulario de solicitud de admisión al Instituto Bíblico
+      const instituteForm = document.getElementById("institute-register-form");
+      if (instituteForm) {
+        instituteForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          closeInstituteModal();
+          showToast("¡Solicitud de admisión enviada! La Dirección Académica te contactará pronto.", "success");
+          instituteForm.reset();
         });
       }
     });
