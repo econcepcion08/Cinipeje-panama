@@ -1765,7 +1765,7 @@
                 src="${hasPhoto ? item.fotoUrl : ""}"
                 alt="Fotografía de ${item.cargo} - ${item.nombre}"
                 onerror="this.onerror=null; this.src='${fallbackSvg}';"
-                class="${hasPhoto ? "" : "hidden"} w-full h-full object-cover"
+                class="${hasPhoto ? "" : "hidden"} w-full h-full object-cover object-top"
               />
               <div id="placeholder-${item.id}" class="${hasPhoto ? "hidden" : "flex"} flex-col items-center justify-center text-center p-2 w-full h-full bg-gradient-to-b from-emerald-50 to-emerald-100/80">
                 <i class="fa-solid ${item.pendiente ? "fa-user-clock text-cinipeje-brown/70" : "fa-user-tie text-cinipeje-green"} text-3xl mb-1"></i>
